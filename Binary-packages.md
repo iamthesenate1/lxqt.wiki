@@ -1,19 +1,21 @@
-As of December 2020 pre-compiled binary packages are provided by all major Linux distributions.   
+As of June 2021 pre-compiled binary packages are provided by all major Linux distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
 |Distribution|Version of LXQt|
 |---|---|
+|ALT Linux|0.17.0|
 |Arch Linux / Manjaro|0.17.0|
-|Debian / Ubuntu|0.16.0|
+|Artix|0.17.0|
+|Debian / Devuan / Ubuntu|0.16.0|
+|Fedora|0.17.0|
+|FreeBSD|0.17.0|
 |Gentoo|0.17.0|
 |Mageia|0.16.0|
-|ROSA Linux|0.14.0|
+|OpenMandriva|0.17.0|
 |openSUSE|0.17.0|
-|||
-|||
-|||
-|||
+|ROSA Linux|0.14.0|
+|Void Linux|0.17.0|
 
 ## Arch Linux
 
