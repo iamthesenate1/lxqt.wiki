@@ -7,7 +7,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Arch Linux / Manjaro|0.17.0|
 |Debian / Ubuntu|0.16.0|
 |Gentoo|0.17.0|
-|Mageia|0.17.0|
+|Mageia|0.16.0|
 |ROSA Linux|0.14.0|
 |openSUSE|0.17.0|
 |||
