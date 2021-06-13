@@ -52,6 +52,10 @@ At the moment no ppa repositories are recommended, existing ones are outdated.
 
 LXQt is included in the official repositories. A corresponding group "lxqt" is available as well.   
 
+## FreeBSD
+
+LXQt is available in the official repositories. You can find information about installing [here](https://wiki.freebsd.org/LXQt).
+
 ## Gentoo
 
 LXQt stable is available in official portage tree (gentoo repository). To install, "emerge lxqt-meta".   
@@ -59,7 +63,7 @@ ebuild files for git snapshots can be found in qt overlay. If you need, do "laym
 
 ## Mageia
 
-A meta-package to install LXQt on Mageia's latest release can be found on [http://mageia.madb.org/package/show/application/0/name/task-lxqt](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
+A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
 
 ## ROSA Linux
 
