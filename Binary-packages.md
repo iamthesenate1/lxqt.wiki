@@ -17,6 +17,7 @@ Basic knowledge of the respective package management tools is required and not w
 |ROSA Linux|0.14.0|
 |Void Linux|0.17.0|
 
+***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug tracker.***
 ## Arch Linux
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
