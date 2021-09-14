@@ -17,7 +17,8 @@ Basic knowledge of the respective package management tools is required and not w
 |ROSA Linux|0.14.0|
 |Void Linux|0.17.0|
 
-***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug tracker.***
+***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug tracker.
+If you want the latest LXQt on such a distro you can build it using the scripts/instructions here. Note that for the latest git your distro must have Qt version ≤ 5.15. If your distro doesn't have that requirement, you can compile version 0.17.***
 ## Arch Linux
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
