@@ -8,8 +8,8 @@ Basic knowledge of the respective package management tools is required and not w
 |Arch Linux / Manjaro|0.17.0|
 |Artix|0.17.0|
 |Debian|0.16.0 (Bullseye)|
-|Devuan|0.15.0 (Devuan 3 "Beowulf") / 0.16.0 (Devuan 4)|
-|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10)|
+|Devuan|0.15.0 (Devuan 3) / 0.16.0 (Devuan 4*)|
+|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10*)|
 |Fedora|0.17.0|
 |FreeBSD|0.17.0|
 |Gentoo|0.17.0|
@@ -18,6 +18,8 @@ Basic knowledge of the respective package management tools is required and not w
 |openSUSE|0.17.0|
 |ROSA Linux|0.14.0|
 |Void Linux|0.17.0|
+
+*-Not yet released
 
 ***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug tracker.
 If you want the latest LXQt on such a distro you can build it using the scripts/instructions [here](https://github.com/lxqt/lxqt). Note that for the latest git your distro must have Qt version ≤ 5.15. If your distro doesn't have that requirement, you can compile version 0.17.***
