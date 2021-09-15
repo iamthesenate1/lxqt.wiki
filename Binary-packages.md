@@ -7,7 +7,9 @@ Basic knowledge of the respective package management tools is required and not w
 |ALT Linux|0.17.0|
 |Arch Linux / Manjaro|0.17.0|
 |Artix|0.17.0|
-|Debian / Devuan / Ubuntu|0.16.0|
+|Debian|0.16.0 (Bullseye)|
+|Devuan|0.15.0 (Devuan 3 "Beowulf") / 0.16.0 (Devuan 4)|
+|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10|
 |Fedora|0.17.0|
 |FreeBSD|0.17.0|
 |Gentoo|0.17.0|
