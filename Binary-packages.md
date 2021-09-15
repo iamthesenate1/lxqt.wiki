@@ -9,7 +9,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Artix|0.17.0|
 |Debian|0.16.0 (Bullseye)|
 |Devuan|0.15.0 (Devuan 3 "Beowulf") / 0.16.0 (Devuan 4)|
-|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10|
+|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10)|
 |Fedora|0.17.0|
 |FreeBSD|0.17.0|
 |Gentoo|0.17.0|
@@ -35,7 +35,7 @@ Nearly identical as Arch Linux. Note that prebuilt packages from the archlinuxcn
 
 ### Debian
 
-The stable release of LXQt 0.14.x is available in Debian's official repositories as of Debian 10 "buster". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
+The stable release of LXQt 0.16.x is available in Debian's official repositories as of Debian 11 "bullseye". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
 
 ### Siduction
 
