@@ -21,7 +21,7 @@ Basic knowledge of the respective package management tools is required and not w
 
 *-Not yet released
 
-***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug tracker.
+***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers.
 If you want the latest LXQt on such a distro you can build it using the instructions [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).***
 ## Arch Linux
 
